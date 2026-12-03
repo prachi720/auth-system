@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureAuth | User Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="auth-container" id="authSection">
+    <div class="tabs">
+      <button id="loginTab" class="tab active" onclick="switchMode('login')">Login</button>
+      <button id="registerTab" class="tab" onclick="switchMode('register')">Register</button>
+    </div>
+
+    <div id="alertBox" class="alert hidden"></div>
+
+    <!-- Login Form -->
+    <form id="loginForm">
+      <h2>Welcome Back</h2>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter password" required>
+      </div>
+      <button type="submit" class="btn">Sign In</button>
+    </form>
+
+    <!-- Register Form -->
+    <form id="registerForm" class="hidden">
+      <h2>Create Account</h2>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="regUsername" placeholder="Choose a username" required>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="regEmail" placeholder="you@example.com" required>
+      </div>
+      <div class="form-group">
+        <label>Password (min 6 chars)</label>
+        <input type="password" id="regPassword" placeholder="Create strong password" required>
+      </div>
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </div>
+
+  <!-- Protected Dashboard -->
+  <div class="dashboard-card hidden" id="dashboardSection">
+    <div class="dash-header">
+      <h2 id="welcomeText">Protected Dashboard</h2>
+      <button class="btn btn-logout" onclick="logout()">Logout</button>
+    </div>
+    <div class="user-info">
+      <p><strong>User ID:</strong> <span id="dashUserId"></span></p>
+      <p><strong>Email:</strong> <span id="dashEmail"></span></p>
+      <p class="status-pill">Authenticated via JWT Token</p>
+    </div>
+    <p id="secretMessage" class="secret-box"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
