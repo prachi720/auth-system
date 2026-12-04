@@ -1,6 +1,8 @@
 # Task 3: User Authentication & Authorization System
-google drive link : [https://drive.google.com/drive/folders/1j4GAC-MBxiF1KZyFhqInmhS9qIk2uwT1?usp=sharing]
 A secure, token-based authentication and protected dashboard system built with **Node.js**, **Express.js**, **MySQL**, **bcrypt**, and **JSON Web Tokens (JWT)**.
+
+# \## Google Drive
+# \- \*\*Drive Link:\*\* \[https://drive.google.com/drive/folders/1j4GAC-MBxiF1KZyFhqInmhS9qIk2uwT1?usp=sharing]
 
 ## Tech Stack
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript
